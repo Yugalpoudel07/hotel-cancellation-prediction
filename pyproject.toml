@@ -1,0 +1,15 @@
+[project]
+name = "hotel-cancellation-prediction"
+version = "1.0.0"
+description = "Predict hotel booking cancellations at booking time (ML + Streamlit + Flask)"
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 160
+extend-exclude = ["notebooks"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B", "I"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

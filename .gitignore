@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ---- Project-specific rules ----
+# Raw and processed data are downloaded/created by `python -m src.data` (keeps the repo small)
+data/raw/
+data/processed/
+.ruff_cache/
+.DS_Store

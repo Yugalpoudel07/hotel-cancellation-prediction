@@ -1,0 +1,12 @@
+Booking reference,Hotel,Date booked,Arrival date,Departure date,Adults,Children,Country,Booked through,Deposit,Price per night,Meal,Special requests,Stayed with us before,Previous cancellations
+BK-1001,City hotel,2027-01-05,2027-01-28,2027-02-01,2,0,Netherlands,Online travel website,,61,Breakfast,1,No,0
+BK-1002,City hotel,2027-02-23,2027-02-24,2027-02-25,1,0,Portugal,Direct,,83,Breakfast,1,No,0
+BK-1003,City hotel,2026-11-26,2027-07-06,2027-07-11,2,0,Portugal,Online travel website,,91,Room only,1,No,1
+BK-1004,Resort hotel,2027-06-29,2027-07-27,2027-07-29,2,0,Spain,Online travel website,,194,Breakfast,0,No,0
+BK-1005,Resort hotel,2027-10-27,2027-10-27,2027-10-28,1,0,Portugal,Travel agent,,31,Breakfast,0,No,0
+BK-1006,Resort hotel,2027-10-26,2027-10-28,2027-10-29,1,0,Portugal,Company,,48,Breakfast,0,No,0
+BK-1007,Resort hotel,2026-10-13,2027-09-21,2027-09-25,2,0,Portugal,Company,,62,Breakfast + dinner,0,Yes,0
+BK-1008,Resort hotel,2027-02-12,2027-02-12,2027-02-13,2,0,Portugal,Direct,,50,Breakfast,0,No,0
+BK-1009,City hotel,2026-10-17,2027-07-04,2027-07-08,3,0,Portugal,Group,,84,Breakfast,0,No,0
+BK-1010,Resort hotel,2027-01-17,2027-06-06,2027-06-20,2,0,United Kingdom,Travel agent,,65,Breakfast,0,No,0
+BK-1011,City hotel,2027-04-22,2027-05-05,2027-05-08,2,0,COL,Online travel website,,150,Room only,0,No,0

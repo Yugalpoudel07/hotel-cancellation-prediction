@@ -1,0 +1,10 @@
+# What the Booking Check app and the REST API need to run (also used by Streamlit Cloud and Docker).
+# Versions pinned so the saved model loads exactly as trained.
+# For notebooks, tests and retraining, install requirements-dev.txt instead.
+numpy==2.5.3
+pandas==3.0.5
+scikit-learn==1.9.1
+scipy==1.18.1
+joblib==1.6.0
+streamlit==1.67.0
+flask==3.1.3

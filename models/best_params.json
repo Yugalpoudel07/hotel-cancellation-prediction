@@ -1,0 +1,52 @@
+{
+  "model_name": "Random Forest",
+  "cv_roc_auc": 0.813628021925157,
+  "params": {
+    "model__max_depth": 20,
+    "model__max_features": "sqrt",
+    "model__min_samples_leaf": 4,
+    "model__n_estimators": 253
+  },
+  "all_results": {
+    "Logistic Regression": {
+      "cv_roc_auc": 0.8068357845527527,
+      "params": {
+        "model__C": 0.006290644294586149,
+        "model__class_weight": null,
+        "model__penalty": "l2"
+      }
+    },
+    "Random Forest": {
+      "cv_roc_auc": 0.813628021925157,
+      "params": {
+        "model__max_depth": 20,
+        "model__max_features": "sqrt",
+        "model__min_samples_leaf": 4,
+        "model__n_estimators": 253
+      }
+    },
+    "Hist Gradient Boosting": {
+      "cv_roc_auc": 0.8011588628294,
+      "params": {
+        "model__l2_regularization": 0.004936948694960458,
+        "model__learning_rate": 0.057670399245517284,
+        "model__max_iter": 199,
+        "model__max_leaf_nodes": 18,
+        "model__min_samples_leaf": 11
+      }
+    },
+    "LightGBM": {
+      "cv_roc_auc": 0.7998931433547025,
+      "params": {
+        "model__colsample_bytree": 0.7361074625809747,
+        "model__learning_rate": 0.014308552498147852,
+        "model__min_child_samples": 140,
+        "model__n_estimators": 204,
+        "model__num_leaves": 28,
+        "model__reg_lambda": 0.09444574254983566,
+        "model__subsample": 0.8090931317527976,
+        "model__subsample_freq": 1
+      }
+    }
+  }
+}

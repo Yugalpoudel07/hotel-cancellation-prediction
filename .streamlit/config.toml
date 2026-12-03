@@ -1,0 +1,9 @@
+# Hide developer controls (Deploy button, rerun menu) so hotel staff only see the tool.
+[client]
+toolbarMode = "viewer"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#1a5fb4"
