@@ -6,6 +6,9 @@ so fewer rooms end up empty.**
 No technical knowledge is needed to use it: you type in a booking the way you would in your reservation system,
 and you get a clear answer in plain words: 🟢 Low risk, 🟡 Medium risk or 🔴 High risk, plus a short to-do list.
 
+### 👉 [Open Booking Check online](https://hotel-cancellation-prediction-yugal-poudel.streamlit.app/): nothing to install
+
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://hotel-cancellation-prediction-yugal-poudel.streamlit.app/)
 ![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.9-F7931E?logo=scikitlearn&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-app-FF4B4B?logo=streamlit&logoColor=white)
@@ -46,11 +49,11 @@ There are two ways to use Booking Check. Staff don't need to install anything wi
 
 ### Option 1: use it online (easiest)
 
-Open the **Booking Check link** your manager shares (it looks like `https://….streamlit.app`) in any web browser:
-on a computer, tablet or phone. Bookmark it. That's all.
+Open **[hotel-cancellation-prediction-yugal-poudel.streamlit.app](https://hotel-cancellation-prediction-yugal-poudel.streamlit.app/)**
+in any web browser: on a computer, tablet or phone. Bookmark it. That's all.
 
-*No link yet? Whoever looks after the app can put it online for free in about 10 minutes:
-see [Put the app online](#put-the-app-online) below.*
+*If the page says the app is asleep, click the button to wake it up and wait about a minute.
+Want your own copy online for your hotel? See [Put the app online](#put-the-app-online) below.*
 
 ### Option 2: run it on your own computer
 
